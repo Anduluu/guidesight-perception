@@ -1,0 +1,22 @@
+[project]
+name = "guidesight-perception"
+version = "1.0.0"
+description = "Street detector fine-tune, traffic-light rules and evaluation for a walking assistant"
+requires-python = ">=3.11"
+license = { text = "AGPL-3.0-only" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+# Experiment scripts, kept as they ran on Kaggle and Colab.
+"training/*" = ["E", "B", "UP", "I", "F"]
+"light_study/*" = ["E", "B", "UP", "I", "F"]
+"evaluation/vlm_checks.py" = ["E501", "UP031"]

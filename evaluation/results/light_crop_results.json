@@ -1,0 +1,40 @@
+{
+ "tau": 0.9534090591430664,
+ "val_top1": 0.8559077978134155,
+ "validation_crops": {
+  "red_n": 219,
+  "red_said_green": 1,
+  "red_said_red": 196,
+  "green_n": 342,
+  "green_said_green": 237,
+  "green_said_red": 20,
+  "unknown": 107
+ },
+ "imvisible_test_images": {
+  "red_n": 226,
+  "red_said_green": 4,
+  "red_said_red": 174,
+  "green_n": 329,
+  "green_said_green": 200,
+  "green_said_red": 29,
+  "unknown": 148
+ },
+ "singapore_det_box": {
+  "red_n": 28,
+  "red_said_green": 0,
+  "red_said_red": 16,
+  "green_n": 3,
+  "green_said_green": 0,
+  "green_said_red": 1,
+  "unknown": 14
+ },
+ "singapore_gt_box": {
+  "red_n": 28,
+  "red_said_green": 0,
+  "red_said_red": 28,
+  "green_n": 3,
+  "green_said_green": 0,
+  "green_said_red": 1,
+  "unknown": 2
+ }
+}
